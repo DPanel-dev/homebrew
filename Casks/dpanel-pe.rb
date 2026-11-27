@@ -1,9 +1,9 @@
 cask "dpanel-pe" do
   arch arm: "arm64", intel: "amd64"
 
-  version "1.11.3,202611011130"
-  sha256 arm:   "87bfe61e50d3ca4203c96a4feaccedfb237e5e32496d823427364a0ba8c167f7",
-         intel: "18d2520ca98878b2ace44527ea46b8aaddcb859403cb33adf3c4ebc580647273"
+  version "1.11.3,202611271543"
+  sha256 arm:   "2cf80857f3fe8b82b5b45d78c0b20f4d6d098100305aa0e51abaf36ddad4c987",
+         intel: "2af50dda8021c7d0d5014d12a30f0846fe26eda42ec8f62e774c2a274e2dcf85"
 
   url "https://github.com/donknap/dpanel/releases/download/v#{version.before_comma}/dpanel-desktop-pe-darwin-#{arch}.app.zip"
   name "DPanelDesktop PE"
